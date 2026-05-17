@@ -1,0 +1,33 @@
+Ubuntu Dual-Boot Install Steps (alongside Windows)
+=====================================================
+
+BEFORE REBOOTING: read all steps, then boot USB.
+
+1. Boot USB → choose "Try Ubuntu"
+
+2. Wait for the desktop to appear
+
+3. Click the apps grid (bottom-left) → open GParted
+
+4. Top-right dropdown → select the T705 disk
+   (the biggest disk, ~1 TB)
+
+5. Right-click the large NTFS partition → Resize/Move
+
+6. Drag the RIGHT EDGE LEFT until:
+      "Free space following" = 256000 MB  (≈ 256 GB)
+   Then click Resize
+
+7. Click the green tick (✔) → Apply → wait ~2 minutes
+
+8. Close GParted
+
+9. Double-click "Install Ubuntu" on the desktop
+
+10. On the "How do you want to install Ubuntu?" screen:
+    → Choose "Install Ubuntu alongside Windows Boot Manager"
+    → Click Next and follow the prompts
+
+!! DO NOT touch the Y: or Z: disks at any point !!
+
+Done — the installer will handle everything else.
